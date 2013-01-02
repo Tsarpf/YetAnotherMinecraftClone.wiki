@@ -5,3 +5,4 @@ A few screenshots from along the way:
 
 ![](http://kuvaton.com/k/YJ6s.png)
 Some scenery, with better shadows it would probably look awesome \\:D/
+(The camera is looking almost directly upwards, in case you have trouble understanding what the heck is happening in the picture)
